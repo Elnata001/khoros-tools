@@ -29,7 +29,7 @@ Algumas ferramentas têm um vídeo curto, sem som. Clique na imagem para ver a a
 | Gerenciador de Níveis | Cria, renomeia, muda a elevação e exclui níveis numa tabela, e cria as plantas deles. |
 | Selecionar nível | Seleciona todos os elementos com base nos níveis escolhidos. |
 | Clonar nível | Copia os elementos de um nível para outros, na mesma altura relativa. |
-| Índices urbanísticos | Calcula a taxa de ocupação, o coeficiente de aproveitamento e a taxa de permeabilidade, compara com os limites informados e cria a tabela para a folha. |
+| Índices urbanísticos | Calcula a taxa de ocupação, o coeficiente de aproveitamento e a taxa de permeabilidade, compara com os limites informados e cria a tabela para a folha.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/indices-urbanisticos.gif"><img src="videos/capas/indices-urbanisticos.jpg" width="480" alt="Assistir ao vídeo: Índices urbanísticos"></a><br>Vídeo (74 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/indices-urbanisticos.mp4">baixar em alta definição</a> (MP4, 22 MB) |
 
 ### Arquitetura
 | Ferramenta | O que faz |
