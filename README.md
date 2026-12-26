@@ -21,23 +21,23 @@ O instalador ainda não tem assinatura digital, então o Windows pode mostrar um
 
 ## Vídeos
 
-Clique na imagem para assistir. Os vídeos não têm som.
+Clique na imagem para ver a animação no navegador; ela pode levar alguns segundos para carregar. Para assistir com mais qualidade, baixe o MP4. Os vídeos não têm som.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="videos/carregar-topografia.mp4"><img src="videos/capas/carregar-topografia.jpg" alt="Assistir ao vídeo: Carregar topografia"></a><br><b>Carregar topografia</b> (39 s)<br>Busca um endereço e traz o relevo, as ruas e as construções.</td>
-<td width="50%" valign="top"><a href="videos/carregar-topografia-prefeitura.mp4"><img src="videos/capas/carregar-topografia-prefeitura.jpg" alt="Assistir ao vídeo: Carregar topografia com arquivos da prefeitura"></a><br><b>Carregar topografia com arquivos da prefeitura</b> (1 min 17 s)<br>Importa Shapefiles, encontra o lote pelo cadastro e alinha a frente ao projeto.</td>
+<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia.gif"><img src="videos/capas/carregar-topografia.jpg" alt="Assistir ao vídeo: Carregar topografia"></a><br><b>Carregar topografia</b> (39 s)<br>Busca um endereço e traz o relevo, as ruas e as construções.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia.mp4">Baixar em alta definição</a> (MP4, 27 MB)</td>
+<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia-prefeitura.gif"><img src="videos/capas/carregar-topografia-prefeitura.jpg" alt="Assistir ao vídeo: Carregar topografia com arquivos da prefeitura"></a><br><b>Carregar topografia com arquivos da prefeitura</b> (1 min 17 s)<br>Importa Shapefiles, encontra o lote pelo cadastro e alinha a frente ao projeto.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia-prefeitura.mp4">Baixar em alta definição</a> (MP4, 27 MB)</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="videos/planificar-vias.mp4"><img src="videos/capas/planificar-vias.jpg" alt="Assistir ao vídeo: Planificar vias e Rebaixar"></a><br><b>Planificar vias e Rebaixar</b> (57 s)<br>Molda as ruas no terreno e faz a rampa de travessia e a entrada de garagem.</td>
-<td width="50%" valign="top"><a href="videos/madeiramento-revit.mp4"><img src="videos/capas/madeiramento-revit.jpg" alt="Assistir ao vídeo: Madeiramento"></a><br><b>Madeiramento</b> (38 s)<br>Gera treliças, terças, caibros e ripas a partir do telhado.</td>
+<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/planificar-vias.gif"><img src="videos/capas/planificar-vias.jpg" alt="Assistir ao vídeo: Planificar vias e Rebaixar"></a><br><b>Planificar vias e Rebaixar</b> (57 s)<br>Molda as ruas no terreno e faz a rampa de travessia e a entrada de garagem.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/planificar-vias.mp4">Baixar em alta definição</a> (MP4, 19 MB)</td>
+<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/madeiramento-revit.gif"><img src="videos/capas/madeiramento-revit.jpg" alt="Assistir ao vídeo: Madeiramento"></a><br><b>Madeiramento</b> (38 s)<br>Gera treliças, terças, caibros e ripas a partir do telhado.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/madeiramento-revit.mp4">Baixar em alta definição</a> (MP4, 23 MB)</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="videos/montar-familia.mp4"><img src="videos/capas/montar-familia.jpg" alt="Assistir ao vídeo: Montar família"></a><br><b>Montar família</b> (49 s)<br>Transforma um gabinete em família, com porta e gaveta que abrem.</td>
-<td width="50%" valign="top"><a href="videos/revestir.mp4"><img src="videos/capas/revestir.jpg" alt="Assistir ao vídeo: Revestir"></a><br><b>Revestir</b> (43 s)<br>Aplica pedra, ripado e tijolo em 3D nas paredes.</td>
+<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/montar-familia.gif"><img src="videos/capas/montar-familia.jpg" alt="Assistir ao vídeo: Montar família"></a><br><b>Montar família</b> (49 s)<br>Transforma um gabinete em família, com porta e gaveta que abrem.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/montar-familia.mp4">Baixar em alta definição</a> (MP4, 21 MB)</td>
+<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/revestir.gif"><img src="videos/capas/revestir.jpg" alt="Assistir ao vídeo: Revestir"></a><br><b>Revestir</b> (43 s)<br>Aplica pedra, ripado e tijolo em 3D nas paredes.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/revestir.mp4">Baixar em alta definição</a> (MP4, 19 MB)</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="videos/cobogo.mp4"><img src="videos/capas/cobogo.jpg" alt="Assistir ao vídeo: Cobogó"></a><br><b>Cobogó</b> (35 s)<br>Desenha o padrão e preenche a parede-cortina.</td>
+<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/cobogo.gif"><img src="videos/capas/cobogo.jpg" alt="Assistir ao vídeo: Cobogó"></a><br><b>Cobogó</b> (35 s)<br>Desenha o padrão e preenche a parede-cortina.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/cobogo.mp4">Baixar em alta definição</a> (MP4, 27 MB)</td>
 </tr>
 </table>
 
