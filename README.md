@@ -19,31 +19,9 @@ O instalador ainda não tem assinatura digital, então o Windows pode mostrar um
 
 **Atualizações:** ao abrir o Revit, o plugin avisa quando há versão nova. Se você aceitar, ela é instalada quando o Revit for fechado.
 
-## Vídeos
-
-Clique na imagem para ver a animação no navegador; ela pode levar alguns segundos para carregar. Para assistir com mais qualidade, baixe o MP4. Os vídeos não têm som.
-
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia.gif"><img src="videos/capas/carregar-topografia.jpg" alt="Assistir ao vídeo: Carregar topografia"></a><br><b>Carregar topografia</b> (39 s)<br>Busca um endereço e traz o relevo, as ruas e as construções.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia.mp4">Baixar em alta definição</a> (MP4, 27 MB)</td>
-<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia-prefeitura.gif"><img src="videos/capas/carregar-topografia-prefeitura.jpg" alt="Assistir ao vídeo: Carregar topografia com arquivos da prefeitura"></a><br><b>Carregar topografia com arquivos da prefeitura</b> (1 min 17 s)<br>Importa Shapefiles, encontra o lote pelo cadastro e alinha a frente ao projeto.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia-prefeitura.mp4">Baixar em alta definição</a> (MP4, 27 MB)</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/planificar-vias.gif"><img src="videos/capas/planificar-vias.jpg" alt="Assistir ao vídeo: Planificar vias e Rebaixar"></a><br><b>Planificar vias e Rebaixar</b> (57 s)<br>Molda as ruas no terreno e faz a rampa de travessia e a entrada de garagem.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/planificar-vias.mp4">Baixar em alta definição</a> (MP4, 19 MB)</td>
-<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/madeiramento-revit.gif"><img src="videos/capas/madeiramento-revit.jpg" alt="Assistir ao vídeo: Madeiramento"></a><br><b>Madeiramento</b> (38 s)<br>Gera treliças, terças, caibros e ripas a partir do telhado.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/madeiramento-revit.mp4">Baixar em alta definição</a> (MP4, 23 MB)</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/montar-familia.gif"><img src="videos/capas/montar-familia.jpg" alt="Assistir ao vídeo: Montar família"></a><br><b>Montar família</b> (49 s)<br>Transforma um gabinete em família, com porta e gaveta que abrem.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/montar-familia.mp4">Baixar em alta definição</a> (MP4, 21 MB)</td>
-<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/revestir.gif"><img src="videos/capas/revestir.jpg" alt="Assistir ao vídeo: Revestir"></a><br><b>Revestir</b> (43 s)<br>Aplica pedra, ripado e tijolo em 3D nas paredes.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/revestir.mp4">Baixar em alta definição</a> (MP4, 19 MB)</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/cobogo.gif"><img src="videos/capas/cobogo.jpg" alt="Assistir ao vídeo: Cobogó"></a><br><b>Cobogó</b> (35 s)<br>Desenha o padrão e preenche a parede-cortina.<br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/cobogo.mp4">Baixar em alta definição</a> (MP4, 27 MB)</td>
-</tr>
-</table>
-
-Os vídeos são recriações ilustrativas da interface do Revit, com resultados calculados pelo plugin. No vídeo com arquivos da prefeitura, o site, o município e o terreno são fictícios.
-
 ## Ferramentas
+
+Algumas ferramentas têm um vídeo curto, sem som. Clique na imagem para ver a animação no navegador; ela pode levar alguns segundos para carregar. Os vídeos são recriações ilustrativas da interface do Revit, com resultados calculados pelo plugin. No vídeo com arquivos da prefeitura, o site, o município e o terreno são fictícios.
 
 ### Projeto
 | Ferramenta | O que faz |
@@ -58,8 +36,8 @@ Os vídeos são recriações ilustrativas da interface do Revit, com resultados 
 |---|---|
 | Chanfro | Chanfra ou arredonda arestas de paredes, pisos, pilares, vigas e outros elementos, com prévia 3D. |
 | Nervura | Transforma um piso em laje nervurada. Também faz forros e ripados de madeira. |
-| Cobogó | Preenche uma parede-cortina com cobogós e tijolos de vidro num padrão desenhado por você. |
-| Revestir | Cria revestimentos em 3D nas paredes: clapboard, ripado, tijolo aparente, placas e pedra. |
+| Cobogó | Preenche uma parede-cortina com cobogós e tijolos de vidro num padrão desenhado por você.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/cobogo.gif"><img src="videos/capas/cobogo.jpg" width="480" alt="Assistir ao vídeo: Cobogó"></a><br>Vídeo (35 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/cobogo.mp4">baixar em alta definição</a> (MP4, 27 MB) |
+| Revestir | Cria revestimentos em 3D nas paredes: clapboard, ripado, tijolo aparente, placas e pedra.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/revestir.gif"><img src="videos/capas/revestir.jpg" width="480" alt="Assistir ao vídeo: Revestir"></a><br>Vídeo (43 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/revestir.mp4">baixar em alta definição</a> (MP4, 19 MB) |
 
 ### União
 | Ferramenta | O que faz |
@@ -72,24 +50,24 @@ Os vídeos são recriações ilustrativas da interface do Revit, com resultados 
 | Ferramenta | O que faz |
 |---|---|
 | Treliças | Gera as tesouras a partir do telhado modelado, plano ou curvo. |
-| Terças, Caibros e Ripas | Distribuem as peças pelas águas do telhado, com as camadas encaixadas. |
+| Terças, Caibros e Ripas | Distribuem as peças pelas águas do telhado, com as camadas encaixadas.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/madeiramento-revit.gif"><img src="videos/capas/madeiramento-revit.jpg" width="480" alt="Assistir ao vídeo: Madeiramento"></a><br>Das treliças às ripas (38 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/madeiramento-revit.mp4">baixar em alta definição</a> (MP4, 23 MB) |
 | Refazer madeiramento | Gera a estrutura de novo depois que o telhado muda. |
 
 ### Topografia
 | Ferramenta | O que faz |
 |---|---|
-| Carregar topografia | Traz de um mapa o relevo, as ruas, os rios e as construções em 3D, e alinha a frente do lote ao projeto. Também usa arquivos da prefeitura em Shapefile, KML, GeoJSON ou DXF. |
+| Carregar topografia | Traz de um mapa o relevo, as ruas, os rios e as construções em 3D, e alinha a frente do lote ao projeto. Também usa arquivos da prefeitura em Shapefile, KML, GeoJSON ou DXF.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia.gif"><img src="videos/capas/carregar-topografia.jpg" width="480" alt="Assistir ao vídeo: Carregar topografia"></a><br>Com o mapa (39 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia.mp4">baixar em alta definição</a> (MP4, 27 MB)<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia-prefeitura.gif"><img src="videos/capas/carregar-topografia-prefeitura.jpg" width="480" alt="Assistir ao vídeo: Carregar topografia com arquivos da prefeitura"></a><br>Com arquivos da prefeitura (1 min 17 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia-prefeitura.mp4">baixar em alta definição</a> (MP4, 27 MB) |
 | Suavizar terreno | Suaviza as curvas de nível e as arestas do sólido topográfico. |
-| Planificar vias | Projeta as rampas das ruas e molda o terreno, com pista, guia e calçada. |
+| Planificar vias | Projeta as rampas das ruas e molda o terreno, com pista, guia e calçada.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/planificar-vias.gif"><img src="videos/capas/planificar-vias.jpg" width="480" alt="Assistir ao vídeo: Planificar vias e Rebaixar"></a><br>Com o Rebaixar (57 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/planificar-vias.mp4">baixar em alta definição</a> (MP4, 19 MB) |
 | Piso tátil | Cria a sinalização tátil nas calçadas, com base na NBR 16537. |
-| Rebaixar | Faz a rampa de travessia, com base na NBR 9050, e o rebaixo para garagem. |
+| Rebaixar | Faz a rampa de travessia, com base na NBR 9050, e o rebaixo para garagem. Aparece no vídeo do Planificar vias. |
 | Norte | Cria um símbolo apontado para o norte verdadeiro ou gira o símbolo selecionado. |
 
 ### Famílias
 | Ferramenta | O que faz |
 |---|---|
 | Criar família | Cria famílias paramétricas a partir de receitas, com uma biblioteca de exemplos. As receitas novas podem ser escritas com o Claude, a partir de uma descrição ou de uma imagem. |
-| Montar família | Transforma elementos do projeto em uma família, com portas e gavetas que abrem. Também permite editar a família e desmontá-la de volta nos elementos originais. |
+| Montar família | Transforma elementos do projeto em uma família, com portas e gavetas que abrem. Também permite editar a família e desmontá-la de volta nos elementos originais.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/montar-familia.gif"><img src="videos/capas/montar-familia.jpg" width="480" alt="Assistir ao vídeo: Montar família"></a><br>Vídeo (49 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/montar-familia.mp4">baixar em alta definição</a> (MP4, 21 MB) |
 
 ## Antes de usar em projeto
 
