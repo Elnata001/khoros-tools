@@ -66,7 +66,7 @@ Algumas ferramentas têm um vídeo curto, sem som. Clique na imagem para ver a a
 ### Famílias
 | Ferramenta | O que faz |
 |---|---|
-| Criar família | Cria famílias paramétricas a partir de receitas, com uma biblioteca de exemplos. As receitas novas podem ser escritas com o Claude, a partir de uma descrição ou de uma imagem. |
+| Criar família | Cria famílias paramétricas a partir de receitas, com uma biblioteca de exemplos. As receitas novas podem ser escritas com o Claude, a partir de uma descrição ou de uma imagem.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/criar-familia.gif"><img src="videos/capas/criar-familia.jpg" width="480" alt="Assistir ao vídeo: criar família"></a><br>Vídeo (62 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/criar-familia.mp4">baixar em alta definição</a> (MP4, 17 MB) |
 | Montar família | Transforma elementos do projeto em uma família, com portas e gavetas que abrem. Também permite editar a família e desmontá-la de volta nos elementos originais.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/montar-familia.gif"><img src="videos/capas/montar-familia.jpg" width="480" alt="Assistir ao vídeo: Montar família"></a><br>Vídeo (49 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/montar-familia.mp4">baixar em alta definição</a> (MP4, 21 MB) |
 
 ## Antes de usar em projeto
