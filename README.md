@@ -35,7 +35,7 @@ Algumas ferramentas têm um vídeo curto, sem som. Clique na imagem para ver a a
 | Ferramenta | O que faz |
 |---|---|
 | Chanfro | Chanfra ou arredonda arestas de paredes, pisos, pilares, vigas e outros elementos, com prévia 3D. |
-| Nervura | Transforma um piso em laje nervurada. Também faz forros e ripados de madeira. |
+| Nervura | Transforma um piso em laje nervurada. Também faz forros e ripados de madeira.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/nervura.gif"><img src="videos/capas/nervura.jpg" width="480" alt="Assistir ao vídeo: Nervura"></a><br>Vídeo (56 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/nervura.mp4">baixar em alta definição</a> (MP4, 21 MB) |
 | Cobogó | Preenche uma parede-cortina com cobogós e tijolos de vidro num padrão desenhado por você.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/cobogo.gif"><img src="videos/capas/cobogo.jpg" width="480" alt="Assistir ao vídeo: Cobogó"></a><br>Vídeo (35 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/cobogo.mp4">baixar em alta definição</a> (MP4, 27 MB) |
 | Revestir | Cria revestimentos em 3D nas paredes: clapboard, ripado, tijolo aparente, placas e pedra.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/revestir.gif"><img src="videos/capas/revestir.jpg" width="480" alt="Assistir ao vídeo: Revestir"></a><br>Vídeo (43 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/revestir.mp4">baixar em alta definição</a> (MP4, 19 MB) |
 
