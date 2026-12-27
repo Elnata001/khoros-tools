@@ -26,10 +26,17 @@ Algumas ferramentas têm um vídeo curto, sem som. Clique na imagem para ver a a
 ### Projeto
 | Ferramenta | O que faz |
 |---|---|
+| Índices urbanísticos | Calcula a taxa de ocupação, o coeficiente de aproveitamento e a taxa de permeabilidade, compara com os limites informados e cria a tabela para a folha.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/indices-urbanisticos.gif"><img src="videos/capas/indices-urbanisticos.jpg" width="480" alt="Assistir ao vídeo: Índices urbanísticos"></a><br>Vídeo (74 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/indices-urbanisticos.mp4">baixar em alta definição</a> (MP4, 22 MB) |
 | Gerenciador de Níveis | Cria, renomeia, muda a elevação e exclui níveis numa tabela, e cria as plantas deles. |
 | Selecionar nível | Seleciona todos os elementos com base nos níveis escolhidos. |
 | Clonar nível | Copia os elementos de um nível para outros, na mesma altura relativa. |
-| Índices urbanísticos | Calcula a taxa de ocupação, o coeficiente de aproveitamento e a taxa de permeabilidade, compara com os limites informados e cria a tabela para a folha.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/indices-urbanisticos.gif"><img src="videos/capas/indices-urbanisticos.jpg" width="480" alt="Assistir ao vídeo: Índices urbanísticos"></a><br>Vídeo (74 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/indices-urbanisticos.mp4">baixar em alta definição</a> (MP4, 22 MB) |
+
+### Modificar
+| Ferramenta | O que faz |
+|---|---|
+| Unir na vista | Une os elementos que se tocam na vista ou no projeto inteiro. |
+| Unir laje, parede ou forro | Une ao elemento escolhido tudo o que encosta nele. |
+| Desfazer união | Desfaz as uniões de um elemento ou da vista inteira. |
 
 ### Arquitetura
 | Ferramenta | O que faz |
@@ -38,13 +45,6 @@ Algumas ferramentas têm um vídeo curto, sem som. Clique na imagem para ver a a
 | Nervura | Transforma um piso em laje nervurada. Também faz forros e ripados de madeira.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/nervura.gif"><img src="videos/capas/nervura.jpg" width="480" alt="Assistir ao vídeo: Nervura"></a><br>Vídeo (56 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/nervura.mp4">baixar em alta definição</a> (MP4, 21 MB) |
 | Cobogó | Preenche uma parede-cortina com cobogós e tijolos de vidro num padrão desenhado por você.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/cobogo.gif"><img src="videos/capas/cobogo.jpg" width="480" alt="Assistir ao vídeo: Cobogó"></a><br>Vídeo (35 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/cobogo.mp4">baixar em alta definição</a> (MP4, 27 MB) |
 | Revestir | Cria revestimentos em 3D nas paredes: clapboard, ripado, tijolo aparente, placas e pedra.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/revestir.gif"><img src="videos/capas/revestir.jpg" width="480" alt="Assistir ao vídeo: Revestir"></a><br>Vídeo (43 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/revestir.mp4">baixar em alta definição</a> (MP4, 19 MB) |
-
-### União
-| Ferramenta | O que faz |
-|---|---|
-| Unir na vista | Une os elementos que se tocam na vista ou no projeto inteiro. |
-| Unir laje, parede ou forro | Une ao elemento escolhido tudo o que encosta nele. |
-| Desfazer união | Desfaz as uniões de um elemento ou da vista inteira. |
 
 ### Madeiramento
 | Ferramenta | O que faz |
@@ -59,6 +59,7 @@ Algumas ferramentas têm um vídeo curto, sem som. Clique na imagem para ver a a
 | Carregar topografia | Traz de um mapa o relevo, as ruas, os rios e as construções em 3D, e alinha a frente do lote ao projeto. Também usa arquivos da prefeitura em Shapefile, KML, GeoJSON ou DXF.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia.gif"><img src="videos/capas/carregar-topografia.jpg" width="480" alt="Assistir ao vídeo: Carregar topografia"></a><br>Com o mapa (39 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia.mp4">baixar em alta definição</a> (MP4, 27 MB)<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia-prefeitura.gif"><img src="videos/capas/carregar-topografia-prefeitura.jpg" width="480" alt="Assistir ao vídeo: Carregar topografia com arquivos da prefeitura"></a><br>Com arquivos da prefeitura (1 min 17 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia-prefeitura.mp4">baixar em alta definição</a> (MP4, 27 MB) |
 | Suavizar terreno | Suaviza as curvas de nível e as arestas do sólido topográfico. |
 | Planificar vias | Projeta as rampas das ruas e molda o terreno, com pista, guia e calçada.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/planificar-vias.gif"><img src="videos/capas/planificar-vias.jpg" width="480" alt="Assistir ao vídeo: Planificar vias e Rebaixar"></a><br>Com o Rebaixar (57 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/planificar-vias.mp4">baixar em alta definição</a> (MP4, 19 MB) |
+| Lotear | Divide a gleba em quadras e lotes a partir das ruas, confere as medidas da lei, propõe ruas novas e monta o quadro de áreas. |
 | Piso tátil | Cria a sinalização tátil nas calçadas, com base na NBR 16537.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/piso-tatil.gif"><img src="videos/capas/piso-tatil.jpg" width="480" alt="Assistir ao vídeo: Piso tátil"></a><br>Vídeo (40 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/piso-tatil.mp4">baixar em alta definição</a> (MP4, 14 MB) |
 | Rebaixar | Faz a rampa de travessia, com base na NBR 9050, e o rebaixo para garagem. Aparece no vídeo do Planificar vias. |
 | Norte | Cria um símbolo apontado para o norte verdadeiro ou gira o símbolo selecionado. |
@@ -68,6 +69,11 @@ Algumas ferramentas têm um vídeo curto, sem som. Clique na imagem para ver a a
 |---|---|
 | Criar família | Cria famílias paramétricas a partir de receitas, com uma biblioteca de exemplos. As receitas novas podem ser escritas com o Claude, a partir de uma descrição ou de uma imagem.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/criar-familia.gif"><img src="videos/capas/criar-familia.jpg" width="480" alt="Assistir ao vídeo: criar família"></a><br>Vídeo (62 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/criar-familia.mp4">baixar em alta definição</a> (MP4, 17 MB) |
 | Montar família | Transforma elementos do projeto em uma família, com portas e gavetas que abrem. Também permite editar a família e desmontá-la de volta nos elementos originais.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/montar-familia.gif"><img src="videos/capas/montar-familia.jpg" width="480" alt="Assistir ao vídeo: Montar família"></a><br>Vídeo (49 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/montar-familia.mp4">baixar em alta definição</a> (MP4, 21 MB) |
+
+### KHOROS
+| Ferramenta | O que faz |
+|---|---|
+| Menu | Monta a barra do seu jeito: quais ferramentas aparecem, em que ordem e em que tamanho. |
 
 ## Antes de usar em projeto
 
