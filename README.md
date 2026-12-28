@@ -64,6 +64,11 @@ Algumas ferramentas têm um vídeo curto, sem som. Clique na imagem para ver a a
 | Rebaixar | Faz a rampa de travessia, com base na NBR 9050, e o rebaixo para garagem. Aparece no vídeo do Planificar vias. |
 | Norte | Cria um símbolo apontado para o norte verdadeiro ou gira o símbolo selecionado. |
 
+### Paisagismo
+| Ferramenta | O que faz |
+|---|---|
+| Plantar | Planta árvores nativas ao longo de calçadas e linhas ou espalhadas numa área, confere a distância até rede elétrica, postes, esquinas, garagens e travessias, e monta o quadro de mudas por espécie. |
+
 ### Famílias
 | Ferramenta | O que faz |
 |---|---|
