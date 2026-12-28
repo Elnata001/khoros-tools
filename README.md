@@ -67,7 +67,7 @@ Algumas ferramentas têm um vídeo curto, sem som. Clique na imagem para ver a a
 ### Paisagismo
 | Ferramenta | O que faz |
 |---|---|
-| Plantar | Planta árvores nativas ao longo de calçadas e linhas ou espalhadas numa área, confere a distância até rede elétrica, postes, esquinas, garagens e travessias, e monta o quadro de mudas por espécie. |
+| Plantar | Planta árvores nativas ao longo de calçadas e linhas ou espalhadas numa área, confere a distância até rede elétrica, postes, esquinas, garagens e travessias, e monta o quadro de mudas por espécie.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/plantar.gif"><img src="videos/capas/plantar.jpg" width="480" alt="Assistir ao vídeo: Plantar"></a><br>Vídeo (59 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/plantar.mp4">baixar em alta definição</a> (MP4, 28 MB) |
 
 ### Famílias
 | Ferramenta | O que faz |
