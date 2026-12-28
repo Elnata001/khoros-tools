@@ -53,11 +53,12 @@ Algumas ferramentas têm um vídeo curto, sem som, que toca sozinho aqui mesmo; 
 | Terças, Caibros e Ripas | Distribuem as peças pelas águas do telhado, com as camadas encaixadas.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/leves/madeiramento-revit.webp"><img src="videos/leves/madeiramento-revit.webp" width="480" alt="Assistir ao vídeo: Madeiramento"></a><br>Das treliças às ripas (38 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/madeiramento-revit.mp4">baixar em alta definição</a> (MP4, 23 MB) |
 | Refazer madeiramento | Gera a estrutura de novo depois que o telhado muda. |
 
-### Topografia
+### Urbanismo
 | Ferramenta | O que faz |
 |---|---|
 | Carregar topografia | Traz de um mapa o relevo, as ruas, os rios e as construções em 3D, e alinha a frente do lote ao projeto. Também usa arquivos da prefeitura em Shapefile, KML, GeoJSON ou DXF.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/leves/carregar-topografia.webp"><img src="videos/leves/carregar-topografia.webp" width="480" alt="Assistir ao vídeo: Carregar topografia"></a><br>Com o mapa (39 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia.mp4">baixar em alta definição</a> (MP4, 27 MB)<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/leves/carregar-topografia-prefeitura.webp"><img src="videos/leves/carregar-topografia-prefeitura.webp" width="480" alt="Assistir ao vídeo: Carregar topografia com arquivos da prefeitura"></a><br>Com arquivos da prefeitura (1 min 17 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/carregar-topografia-prefeitura.mp4">baixar em alta definição</a> (MP4, 27 MB) |
 | Suavizar terreno | Suaviza as curvas de nível e as arestas do sólido topográfico. |
+| Rede elétrica | Cria os postes ao longo das ruas, no espaçamento das concessionárias ou no que você definir, longe de garagens, esquinas e árvores. A fiação não é desenhada, mas o Plantar conta com ela. |
 | Planificar vias | Projeta as rampas das ruas e molda o terreno, com pista, guia e calçada.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/leves/planificar-vias.webp"><img src="videos/leves/planificar-vias.webp" width="480" alt="Assistir ao vídeo: Planificar vias e Rebaixar"></a><br>Com o Rebaixar (57 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/planificar-vias.mp4">baixar em alta definição</a> (MP4, 19 MB) |
 | Lotear | Divide a gleba em quadras e lotes a partir das ruas, confere as medidas da lei, propõe ruas novas e monta o quadro de áreas. |
 | Piso tátil | Cria a sinalização tátil nas calçadas, com base na NBR 16537.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/leves/piso-tatil.webp"><img src="videos/leves/piso-tatil.webp" width="480" alt="Assistir ao vídeo: Piso tátil"></a><br>Vídeo (40 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/piso-tatil.mp4">baixar em alta definição</a> (MP4, 14 MB) |
@@ -68,6 +69,7 @@ Algumas ferramentas têm um vídeo curto, sem som, que toca sozinho aqui mesmo; 
 | Ferramenta | O que faz |
 |---|---|
 | Plantar | Planta árvores nativas ao longo de calçadas e linhas ou espalhadas numa área, confere a distância até rede elétrica, postes, esquinas, garagens e travessias, e monta o quadro de mudas por espécie.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/leves/plantar.webp"><img src="videos/leves/plantar.webp" width="480" alt="Assistir ao vídeo: Plantar"></a><br>Vídeo (59 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/plantar.mp4">baixar em alta definição</a> (MP4, 28 MB) |
+| Canteiro | Transforma um canteiro modelado com paredes em família e o repete ao longo de uma linha, nas árvores, numa área ou nas calçadas. Cada cópia encaixa no terreno do lugar dela, e a tabela soma parede, área de plantio e substrato.<br><br><a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/leves/canteiro.webp"><img src="videos/leves/canteiro.webp" width="480" alt="Assistir ao vídeo: Canteiro"></a><br>Vídeo (67 s) · <a href="https://github.com/Elnata001/khoros-tools/raw/main/videos/canteiro.mp4">baixar em alta definição</a> (MP4, 23 MB) |
 
 ### Famílias
 | Ferramenta | O que faz |
